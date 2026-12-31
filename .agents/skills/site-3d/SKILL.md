@@ -44,3 +44,25 @@ description: Cria sites 3D e animações 3D para web com Three.js e GSAP. Use qu
 - `npm run build` sem erros
 - Se houver navegador disponível: conferir console e tela em 380 px e no desktop
 - Informar o que não foi possível testar
+## Design
+- Antes de codar, defina paleta (4 a 6 cores), fontes e layout com base no assunto do site
+- Evite o genérico: fundo preto, neon e esfera de partículas sem motivo
+- Título claro, um botão principal e texto curto em cada seção
+- Alto contraste entre o texto e a cena
+
+## Modelos 3D
+- Use modelos .glb com licença que permita o uso e anote a fonte
+- Centralize o modelo e ajuste escala e câmera pelo tamanho dele
+- Use iluminação de ambiente (HDRI) para materiais realistas
+- Sem modelo disponível, faça um objeto com geometria e avise que é provisório
+
+## Teste visual
+- Rode o site e use o Playwright para tirar prints em 380 px e 1440 px
+- Tire prints no topo, no meio e no fim da rolagem
+- Corrija texto cortado, objeto fora da tela e erros no console, e teste de novo
+
+## Entrega para cliente
+- Inclua título da página, descrição, favicon e imagem de compartilhamento
+- Se o cliente quiser contato, use um botão de WhatsApp com o número que ele informar
+- Não invente preços, depoimentos nem dados da empresa; marque o que falta preencher
+- Explique em passos simples como publicar o site
